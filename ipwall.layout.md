@@ -35,6 +35,7 @@ frames/intervals/rtsp tcp mode/...
   <img width="230" alt="image" src="https://github.com/doyoulikerock/help/assets/20530486/0e6c76f2-14e9-4acb-a6d9-4afe92e56464">
   - grid on/off
   - align on/off  
-  - 설정 창
-  
+  - 설정 창\
+    <img width="325" alt="image" src="https://github.com/doyoulikerock/help/assets/20530486/711344c4-6797-4bda-8377-d739e87f98d6">
+
 
