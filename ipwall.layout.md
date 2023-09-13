@@ -1,11 +1,6 @@
 # ipwall common layout UI
+![image](https://github.com/doyoulikerock/help/assets/20530486/041fc719-acf7-45f5-a5fe-f33bc1bf70d1)
 
-표출된 layout 편집,\
-linked mode on에서 해당 layout의 변경사항이 실시간 적용.\
-linked mode off에서 manual update로 변경사항 적용.
-> 적용대상:
-> rect add/del/move: mouse event\
-> set source: source UI-item drag&drop
 ### UI menu items
 - layout name 
 편집모드에서 click 시 수정
