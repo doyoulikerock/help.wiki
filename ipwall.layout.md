@@ -5,10 +5,14 @@
 - layout name \
 편집모드에서 click 시 수정
 - Play mode on/off\
+on: layout 내의 channel들에 대한 start playing with options\
+off: layout 내의 channel들에 대한 stop playing\
   <img width="173" alt="image" src="https://github.com/doyoulikerock/help/assets/20530486/98d1a425-0b7d-44d4-8280-43a8feb306b1">
   - options \
 frames/intervals/rtsp tcp mode/...
-- Status on/off
+- Info. on/off\
+on: layout 내의 channel들애 대한 show info.\
+off: layout 내의 channel들에 대한 hide info.
 - 편집모드 on/off\
 마우스 r-click으로 sub menus\
   <img width="132" alt="image" src="https://github.com/doyoulikerock/help/assets/20530486/abd66f8d-08ca-4b50-bca0-d6dadf2c7edb">
