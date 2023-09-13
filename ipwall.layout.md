@@ -4,13 +4,14 @@
 ### UI menu items
 - layout name \
 편집모드에서 click 시 수정
-- Play mode on/off
+- Play mode on/off\
+  <img width="173" alt="image" src="https://github.com/doyoulikerock/help/assets/20530486/98d1a425-0b7d-44d4-8280-43a8feb306b1">
   - options \
 frames/intervals/rtsp tcp mode/...
 - Status on/off
 - 편집모드 on/off\
-마우스 r-click으로 Context menu\
-![image](https://github.com/doyoulikerock/help/assets/20530486/4a6942ff-59e9-4da6-b8ed-3a1fc78a111f)
+마우스 r-click으로 sub menus\
+  <img width="132" alt="image" src="https://github.com/doyoulikerock/help/assets/20530486/abd66f8d-08ca-4b50-bca0-d6dadf2c7edb">
   - Fill All\
     빈칸을 Empty Rect(source 없는)로 채운다.
   - Rename\
@@ -20,6 +21,7 @@ frames/intervals/rtsp tcp mode/...
 
 - Select All on/off 
   - Delete selected items
+  <img width="163" alt="image" src="https://github.com/doyoulikerock/help/assets/20530486/bb692fe6-36d2-4bf5-880b-0f9ebb20894f">
 - Save\
   현재 layout을 저장한다.
   - preset
