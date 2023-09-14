@@ -41,5 +41,7 @@ off: layout 내의 channel들에 대한 hide info.
   - align on/off  
   - 설정 창\
     <img width="325" alt="image" src="https://github.com/doyoulikerock/help/assets/20530486/711344c4-6797-4bda-8377-d739e87f98d6">
+    - color 선택
+    - line style (2차)
 
 
