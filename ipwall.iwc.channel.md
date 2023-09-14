@@ -1,6 +1,9 @@
 # iwc common channel UI.
 
+
+
 ### channel 상태에 따른 UI 
+
 - empty source\
 Closed/Rect added.
 
@@ -23,3 +26,6 @@ Closed/Rect added.
 - Select checkbox
 - playmode on/off
 - Info. on/off
+  - Status 
+  - graph
+  - stream info
