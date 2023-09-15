@@ -6,6 +6,7 @@
 
 - empty source\
 Closed/Rect added.
+<img width="348" alt="image" src="https://github.com/doyoulikerock/help/assets/20530486/1741d864-d88c-4c0c-a7fe-0537bfef4114">
 
 - Set source
 
@@ -19,6 +20,8 @@ Closed/Rect added.
 
 ### mode에 따른 UI
 - edit mode
+<img width="469" alt="image" src="https://github.com/doyoulikerock/help/assets/20530486/70b09882-7f15-492a-b474-a2b606aa7dd0">
+
 - activated 
 - unactivated 
 
