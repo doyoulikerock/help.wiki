@@ -15,7 +15,7 @@ Closed/Rect added.
   - ready \
   (when stream is ready, set Swapchain)
   - first frame is decoded 
-
+  - play freams
 - Disposed 
 
 ### mode에 따른 UI
