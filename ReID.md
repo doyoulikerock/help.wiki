@@ -1,3 +1,6 @@
+Person ReID의 개념과 구현에 대한 시각적 이해를 돕기 위해 아래의 동영상을 참고하실 수 있습니다:
+https://www.youtube.com/watch?v=BPNQqHpLSGk
+
 CCTV에서 동일한 사람을 인식하기 위한 작업은 주로 "Person Re-Identification (Person ReID)" 문제로 분류됩니다. 이는 다양한 카메라 뷰에서 동일한 사람을 식별하는 데 중점을 둔 연구 분야입니다. 이를 지원하는 여러 오픈소스 및 AI 모델이 존재합니다. 아래에 몇 가지 유용한 리소스를 소개합니다.
 
 ---
@@ -143,6 +146,6 @@ Person Re-Identification(ReID)은 다양한 카메라 뷰에서 동일한 사람
 
 위의 리포지토리들은 Person ReID 연구와 구현에 큰 도움이 될 것입니다. 각 리포지토리의 README 파일과 제공된 예제 코드를 참고하여 자신의 프로젝트에 맞게 활용해 보시기 바랍니다.
 
-또한, Person ReID의 개념과 구현에 대한 시각적 이해를 돕기 위해 아래의 동영상을 참고하실 수 있습니다:
+
 
 --- from ChatGPT
