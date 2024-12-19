@@ -3,7 +3,7 @@ CCTV에서 동일한 사람을 인식하기 위한 작업은 주로 "Person Re-I
 ---
 
 ## 1. **Open Source Frameworks**
-### 1.1 [[FastReID](https://github.com/JDAI-CV/fast-reid)](https://github.com/JDAI-CV/fast-reid)
+### 1.1 [FastReID](https://github.com/JDAI-CV/fast-reid)
 - **설명**: JD AI에서 개발한 고성능 Person ReID 프레임워크로, 다양한 백본과 손쉽게 커스터마이징 가능한 구조를 제공합니다.
 - **특징**:
   - PyTorch 기반.
@@ -12,7 +12,7 @@ CCTV에서 동일한 사람을 인식하기 위한 작업은 주로 "Person Re-I
   - 데이터셋 전처리 및 학습 파이프라인 포함.
 - **적합성**: Person ReID 초보자와 전문가 모두에게 적합.
 
-### 1.2 [[DeepPersonReID](https://github.com/KaiyangZhou/deep-person-reid)](https://github.com/KaiyangZhou/deep-person-reid)
+### 1.2 [DeepPersonReID](https://github.com/KaiyangZhou/deep-person-reid)
 - **설명**: PyTorch 기반으로 설계된 사용이 간편한 Person ReID 라이브러리.
 - **특징**:
   - 다양한 Person ReID 모델 구현 (PCB, ResNet50 등).
@@ -20,7 +20,7 @@ CCTV에서 동일한 사람을 인식하기 위한 작업은 주로 "Person Re-I
   - 학습/평가 코드 포함.
   - 커스터마이징 용이.
   
-### 1.3 [[OpenVINO](https://github.com/openvinotoolkit/open_model_zoo)](https://github.com/openvinotoolkit/open_model_zoo)
+### 1.3 [OpenVINO](https://github.com/openvinotoolkit/open_model_zoo)
 - **설명**: Intel의 OpenVINO 도구를 사용하여 Person ReID를 위한 최적화된 모델을 제공합니다.
 - **특징**:
   - Edge 디바이스에서도 실행 가능.
